@@ -7,8 +7,8 @@ class Rustconn < Formula
   # active `sha256` at this indentation — the sed patterns and the CI
   # verification gate are anchored to `^  url` and `^  sha256` (issue #251).
   # PLACEHOLDER_SHA256 is expected here in-tree; only the tap copy has a hash.
-  url "https://github.com/totoshko88/RustConn/archive/refs/tags/v0.27.7.tar.gz"
-  sha256 "40b485adac7e93b38094a1cae31e4e4fb10c650f4fb2fa7feca9c133c59f1810"
+  url "https://github.com/totoshko88/RustConn/archive/refs/tags/v0.27.8.tar.gz"
+  sha256 "862b8944668ff5d5393ecb6ffb3ec4a04b48c1ac42a2702a08ca4d73dbb25202"
   license "GPL-3.0-or-later"
   head "https://github.com/totoshko88/RustConn.git", branch: "main"
 
@@ -238,6 +238,23 @@ class Rustconn < Formula
           <string>#{version}</string>
           <key>NSHighResolutionCapable</key>
           <true/>
+          <key>CFBundleDocumentTypes</key>
+          <array>
+              <dict>
+                  <key>CFBundleTypeName</key><string>RDP connection file</string>
+                  <key>CFBundleTypeRole</key><string>Viewer</string>
+                  <key>LSHandlerRank</key><string>Alternate</string>
+                  <key>CFBundleTypeExtensions</key>
+                  <array><string>rdp</string></array>
+              </dict>
+              <dict>
+                  <key>CFBundleTypeName</key><string>Virt-viewer connection file</string>
+                  <key>CFBundleTypeRole</key><string>Viewer</string>
+                  <key>LSHandlerRank</key><string>Alternate</string>
+                  <key>CFBundleTypeExtensions</key>
+                  <array><string>vv</string></array>
+              </dict>
+          </array>
           <key>LSMinimumSystemVersion</key>
           <string>13.0</string>
           <key>NSDocumentsFolderUsageDescription</key>
