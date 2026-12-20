@@ -7,8 +7,8 @@ class Rustconn < Formula
   # active `sha256` at this indentation — the sed patterns and the CI
   # verification gate are anchored to `^  url` and `^  sha256` (issue #251).
   # PLACEHOLDER_SHA256 is expected here in-tree; only the tap copy has a hash.
-  url "https://github.com/totoshko88/RustConn/archive/refs/tags/v0.28.2.tar.gz"
-  sha256 "d28716caf131a9739377beb09e631f3e22807e9cad5b6e00624dc22fde8024b2"
+  url "https://github.com/totoshko88/RustConn/archive/refs/tags/v0.28.3.tar.gz"
+  sha256 "16f858ee7ff3ea4f5808526b1b5092d9f54358e9da548c28d552fa9fd92fbe49"
   license all_of: ["GPL-3.0-or-later", "CC-BY-4.0"]
   head "https://github.com/totoshko88/RustConn.git", branch: "main"
 
